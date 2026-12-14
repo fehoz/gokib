@@ -1,0 +1,4 @@
+[project]
+name = "gokib"
+version = "0.1.0"
+description = "gokib: compact http utility for mime sniff (python)"
